@@ -1,5 +1,6 @@
 footer {
-  background-color: var(--gray-500);
+  background-image: url(/assets/Background_Contacts.png);
+  background-size: contain;
   padding: 128px 120px 200px 120px;
   
 
@@ -12,7 +13,7 @@ footer {
     }
   }
 
-  #socials {
+  .socials {
     display: flex;
     flex-direction: column;
     width: 400px;
@@ -30,9 +31,18 @@ footer {
     height: 68px;
     background-color: var(--gray-400);
 
-    img {
-      color: var(--gray-300);
-    }
+      .logo {
+        color: var(--gray-300);
+        width: 28px;
+      }
+
+      p.medium {
+        width: 288px;
+        align-self: center;
+      }
+
+
+      }
     }
   }
 }

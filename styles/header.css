@@ -1,0 +1,114 @@
+header {
+
+  background-image: url(/assets/Background_Intro.png);
+  background-position: center;
+  background-size: cover;
+  
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: auto;
+    width: 1040px;
+    padding-top: 120px;
+    gap: 80px;
+
+    #cabecalho {
+      width: 680px;
+      gap: 56px;
+
+
+      #about {
+        gap: 20px;
+        div {
+          #nome {
+            display: flex;
+            flex-direction: row;
+            align-content: center;
+            justify-content: center;
+            gap: 8px;
+            
+            .text {
+              color: var(--gray-200);
+            }
+          }
+
+        
+
+        }
+      }
+
+      .profile {
+        display: flex;
+        flex-direction: column;
+        margin: 8px;
+        width: 112px;
+        height: 112px;
+        justify-self: center;
+        position: relative;
+        
+        
+
+        #profile-pic {
+
+          width: 96px;
+          height: 96px;
+          object-fit: contain;
+          border: 2px solid var(--red);
+          border-radius: 9999px;
+          align-self: center;
+          justify-self: center;
+          margin: auto;
+          
+
+        }
+
+        #profile-logo {
+          width: 32px;
+          height: 32px;
+          position: absolute;
+          z-index: 1;
+          top: 78px;
+          left: 78px;
+          border: 4px var(--gray-500);
+          margin: auto;
+          
+
+          
+        }
+
+      }
+    }
+
+    #tecnologias {
+      display: flex;
+      width: 754px;
+      height: 40px;
+      gap: 16px;
+
+      div {
+        border-radius: 999px;
+        padding: 8px 16px 8px 16px;
+        gap: 8px;
+        display: flex;
+        height: 40px;
+        background-color: var(--gray-400);
+        .logo {
+          width: 24px;
+        }
+      }
+    }
+  }
+
+  #caret {
+    align-self: center;
+    width: 32px;
+    margin-top: 120px;
+  }
+
+
+}

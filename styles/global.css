@@ -2,13 +2,13 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  /* border: solid 1px red; */
+  
 }
 
 :root {
 
   --font-title: 'Asap';
-  --title-lg: 700 56px/120% italic var(--font-title);
+  --title-lg: 700 56px/120%  var(--font-title);
   --title-md: 700 24px/120% var(--font-title);
   --title-sm: 700 16px/120% var(--font-title);
 
@@ -35,9 +35,11 @@
     font: var(--title-lg);
     color: var(--gray-100);
   }
+
   h2 {
     font: var(--title-md);
     color: var(--gray-100);
+    font-style: italic;
   }
   h3 {
     font: var(--title-sm);
