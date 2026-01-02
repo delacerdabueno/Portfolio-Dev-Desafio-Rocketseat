@@ -49,8 +49,9 @@
     color: var(--red)
   }
 
-  p .medium {
+  p.medium {
     font: var(--text-md);
+    color: var(--gray-200);
   }
 
   p.small {

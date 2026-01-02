@@ -1,0 +1,38 @@
+footer {
+  background-color: var(--gray-500);
+  padding: 128px 120px 200px 120px;
+  
+
+   .cabecalho {
+    text-align: center;
+    gap: 8px;
+
+    h4 {
+      color: var(--purple);
+    }
+  }
+
+  #socials {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    margin: auto;
+    gap: 16px;
+    padding-top: 48px;
+
+    .link {
+    border-radius: 8px;
+    padding: 20px;
+    gap: 12px;
+    display: flex;
+    flex-direction: row;
+    width: 400px;
+    height: 68px;
+    background-color: var(--gray-400);
+
+    img {
+      color: var(--gray-300);
+    }
+    }
+  }
+}
