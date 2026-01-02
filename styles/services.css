@@ -1,0 +1,38 @@
+#services {
+  background-color: var(--gray-600);
+  padding: 88px 120px 120px 120px;
+ 
+  
+  .cabecalho {
+    text-align: center;
+    gap: 8px;
+    margin-bottom: 56px;
+  }
+
+  #section-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: auto;
+    width: 888px;
+    gap: 24px;
+
+    .card {
+      border: 2px solid var(--gray-500);
+      border-radius: 12px;
+      width: 280px ;
+      padding: 20px;
+      gap: 20px;
+      padding: 20px;
+
+      .legenda {
+        width: 240px;
+        gap: 8px;
+      }
+    }
+
+
+  }
+  
+  
+}

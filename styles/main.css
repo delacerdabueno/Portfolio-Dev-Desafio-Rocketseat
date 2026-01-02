@@ -5,10 +5,11 @@ main {
   background-color: var(--gray-500);
   #main-container {
     margin: 72px 120px 144px 120px;
-    #cabecalho {
+    .cabecalho {
       width: 1040px;
       text-align: center;
       padding-bottom: 56px;
+      gap: 8px;
     }
     .cards {
       width: 1040px;
